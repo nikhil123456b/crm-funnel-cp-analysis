@@ -6,9 +6,9 @@ Analysis of a real-estate CRM export to find which channel partners (CPs) to foc
 
 ## Dashboard
 
-![Funnel and CP segments](images/funnel-and-cp-segments.png)
+![Funnel and CP segments](images/Funnel_And_Cp_segments.png)
 
-![Locality and RM views](images/locality-and-rm-views.png)
+![Locality and RM views](images/Locality_and_RM_views.png)
 
 ## Business problem
 
