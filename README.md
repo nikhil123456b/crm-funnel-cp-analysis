@@ -112,8 +112,9 @@ Example, no-show rate for visits scheduled 7 days after the lead:
 
 ## Tools
 
-Google Sheets / Excel. An AI assistant was used to help with data cleaning and analysis; [describe what you built and verified yourself].
+Google Sheets / Excel. An AI assistant was used to help with data cleaning and analysis.
 
 ## Author
 
-B Nikhileshwar · [LinkedIn] · [email]
+B Nikhileshwar · https://www.linkedin.com/in/nikhileshwar-b-3b681b210/ · nikhileshwar2270@gmail.com
+
