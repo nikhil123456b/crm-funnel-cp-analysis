@@ -4,6 +4,12 @@ Analysis of a real-estate CRM export to find which channel partners (CPs) to foc
 
 > The dataset is a fictional sample in the format of a CRM export, provided as part of a take-home case study for a resale property brokerage. It is not real company data.
 
+## Dashboard
+
+![Funnel and CP segments](images/funnel-and-cp-segments.png)
+
+![Locality and RM views](images/locality-and-rm-views.png)
+
 ## Business problem
 
 A resale brokerage gets buyers through channel partners (local property brokers). A CP schedules a site visit for a buyer, who may revisit, make an offer, book by paying a token, and finally register the property. If the buyer backs out after booking, the booking is forfeited.
